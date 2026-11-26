@@ -1,0 +1,91 @@
+:root { color-scheme: dark; --bg:#0b1120; --surface:#111a2c; --surface-2:#17233a; --line:#293a59; --text:#e7eefc; --muted:#9daecc; --accent:#6de0bd; --accent2:#72a7ff; --danger:#ff7f96; --fire:#ff826f; --water:#6bb7ff; --wind:#b0e86a; --earth:#daa66c; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:radial-gradient(circle at 90% 0,#1f3a5e 0,transparent 32rem),var(--bg);color:var(--text);line-height:1.45} button,input,select{font:inherit} button{cursor:pointer} button:disabled{cursor:not-allowed;opacity:.5} .wrap{width:min(1180px,100% - 24px);margin:auto;padding-bottom:48px}.hero{padding:26px 0 16px;display:flex;align-items:start;gap:16px;justify-content:space-between}.eyebrow{color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;margin:0 0 3px}.hero h1{font-size:clamp(1.35rem,5vw,2.15rem);line-height:1.1;margin:0}.hero p{color:var(--muted);max-width:720px;margin:7px 0 0}.language{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px}.notice{background:linear-gradient(90deg,#173750,#1a2c4d);border:1px solid #2e6291;color:#cae9ff;padding:11px 13px;border-radius:12px;margin:0 0 15px;font-size:.88rem}.layout{display:grid;grid-template-columns:minmax(290px, .9fr) minmax(0,1.35fr);gap:14px}.stack{display:grid;gap:14px}.card{background:linear-gradient(155deg,rgba(28,43,70,.96),rgba(14,23,39,.96));border:1px solid var(--line);box-shadow:0 12px 25px rgba(0,0,0,.16);border-radius:15px;padding:15px}.card h2{font-size:1rem;margin:0 0 11px}.card h3{font-size:.86rem;margin:14px 0 8px;color:#cddbf7}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.field{display:grid;gap:4px}.field label{font-size:.76rem;color:var(--muted)}.field input,.field select{width:100%;min-width:0;border:1px solid var(--line);background:#09111e;color:var(--text);border-radius:8px;padding:8px}.field small{color:var(--muted);font-size:.7rem}.wide{grid-column:1/-1}.stage-info{font-size:.78rem;color:var(--muted);min-height:1.3em;margin:7px 0}.row{display:flex;align-items:center;gap:8px}.row.between{justify-content:space-between}.row.wrap{flex-wrap:wrap}.button{border:1px solid #437d8d;background:#173e4a;color:#ddfff5;border-radius:9px;padding:8px 11px;font-weight:700}.button.primary{background:linear-gradient(135deg,#1f9b79,#246ca4);border-color:#50d8b1;color:white}.button.secondary{background:#202f4b;color:#e5edff;border-color:#3c5680}.button.danger{background:#482332;border-color:#864258;color:#ffe5ea}.tiny{font-size:.73rem;padding:4px 6px;border-radius:6px}.selected-list{display:grid;gap:8px;min-height:42px}.slot-empty{border:1px dashed #405271;color:var(--muted);border-radius:9px;padding:11px;text-align:center;font-size:.84rem}.selected{display:grid;grid-template-columns:38px 1fr auto;gap:8px;align-items:center;background:#0d1829;border:1px solid #2d4569;border-radius:9px;padding:7px}.skill-icon{width:38px;height:38px;border-radius:8px;object-fit:contain;background:#283448}.selected strong{font-size:.83rem}.selected .sub{font-size:.69rem;color:var(--muted)}.skill-level{display:flex;align-items:center;gap:5px;font-size:.75rem}.skill-level input{width:58px;padding:5px;border-radius:6px;border:1px solid var(--line);background:#09111e;color:var(--text)}.priority{display:flex;gap:3px;margin-top:4px}.skill-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.skill-toolbar input{flex:1 1 150px;border:1px solid var(--line);background:#09111e;color:var(--text);border-radius:9px;padding:9px}.filters{display:flex;gap:5px;overflow:auto;padding-bottom:2px}.filter{white-space:nowrap;border:1px solid var(--line);background:#13203a;color:var(--muted);padding:5px 8px;border-radius:999px;font-size:.75rem}.filter.active{background:#244d58;border-color:#4dc6a9;color:#e8fffa}.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:7px;max-height:590px;overflow:auto;padding-right:2px}.skill{position:relative;text-align:left;display:grid;grid-template-columns:43px 1fr;gap:8px;align-items:center;padding:8px;background:#0d1728;border:1px solid #263a5c;color:var(--text);border-radius:10px}.skill:hover{border-color:#638bc4;background:#12223a}.skill.picked{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.skill img{height:43px;width:43px;border-radius:8px;object-fit:contain;background:#263448}.skill-name{font-weight:750;font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.skill-meta{font-size:.67rem;color:var(--muted);margin-top:3px}.badge{font-size:.61rem;padding:2px 5px;border-radius:5px;color:white;font-weight:750}.Fire{background:#9e443b}.Water{background:#275f9c}.Wind{background:#518342}.Earth{background:#856138}.None{background:#667085}.result{background:linear-gradient(135deg,#143d3c,#172851);border-color:#397f84}.result-main{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;align-items:center}.verdict{font-size:1.2rem;font-weight:850}.verdict.ok{color:var(--accent)}.verdict.no{color:#ffb0bd}.metric{background:rgba(4,11,25,.42);border-radius:10px;padding:9px}.metric .value{font-size:1.2rem;font-weight:800}.metric .label{font-size:.7rem;color:#c1d4e7}.bar{height:8px;background:#09111e;border-radius:999px;overflow:hidden;margin-top:5px}.bar>span{display:block;height:100%;background:linear-gradient(90deg,#71dcab,#6baeff)}.breakdown{width:100%;border-collapse:collapse;margin-top:12px;font-size:.78rem}.breakdown th,.breakdown td{padding:7px 4px;border-bottom:1px solid #2a3b59;text-align:right}.breakdown th:first-child,.breakdown td:first-child{text-align:left}.breakdown img{height:22px;width:22px;vertical-align:middle;margin-right:5px;border-radius:4px}.help{font-size:.76rem;color:var(--muted);margin:9px 0 0}.comparison{overflow:auto}.comparison table{min-width:650px;width:100%;border-collapse:collapse;font-size:.78rem}.comparison th,.comparison td{padding:8px;text-align:left;border-bottom:1px solid var(--line)}.comparison th{color:var(--muted);font-size:.68rem}.foot{color:#7890b6;font-size:.73rem;margin:20px 0 0}.hidden{display:none!important}@media(max-width:800px){.wrap{width:min(100% - 16px,1180px)}.hero{padding-top:18px}.layout{grid-template-columns:1fr}.skill-grid{max-height:440px}.hero{gap:9px}.result-main{grid-template-columns:1fr}.field-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:370px){.field-grid{grid-template-columns:1fr}.wide{grid-column:auto}.skill-grid{grid-template-columns:1fr 1fr}.skill{grid-template-columns:35px 1fr}.skill img{width:35px;height:35px}}
+/* Keep the skill list in the normal page flow on every screen size. */
+.skill-grid { max-height: none !important; overflow: visible !important; }
+.formula-details{margin-top:14px;padding:11px 12px;border:1px solid #397f84;border-radius:10px;background:rgba(4,11,25,.3);font-size:.8rem;overflow-wrap:anywhere}
+.formula-details summary{cursor:pointer;font-weight:700;color:var(--accent);min-height:32px}
+.formula-body p{margin:8px 0;color:#d9e7f7}
+.formula-body .formula-expression{font-weight:700;line-height:1.7}
+.skill-selection{display:none}
+.skill-selection.is-open{display:block;position:fixed;inset:0;z-index:100;overflow-y:auto;border-radius:0;padding:12px max(12px,env(safe-area-inset-right)) 32px max(12px,env(safe-area-inset-left));background:#111a2c}
+.selection-header{position:sticky;top:-12px;z-index:2;background:#111a2c;padding:8px 0}
+.slot-open{position:absolute;inset:0 0 38px;border:0;background:transparent;cursor:pointer}
+.drag-card{position:relative}
+.slot-actions{position:relative;z-index:1}
+.selected-list .slot-empty{cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+.skill-level{display:grid!important;grid-template-columns:1fr 1fr;gap:3px;width:100%}
+.skill-level input{grid-column:1/-1;grid-row:1;text-align:center;width:100%;max-width:none!important;min-width:0}
+.level-step{min-height:36px;border:1px solid #437d8d;background:#173e4a;color:#fff;border-radius:6px;font-size:1.1rem;touch-action:manipulation}
+
+/* Phone layout: preserve the four elements and five equipment slots per row. */
+.stack,.card,.layout,.result-main,.metric { min-width:0; }
+.slot-actions{display:flex;justify-content:center;gap:2px;width:100%}
+.slot-actions .button{padding:4px;min-width:20px}
+.stage-info,.metric,.help,.notice{overflow-wrap:anywhere}
+.spirit-controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.spirit-controls select{min-width:0;max-width:100%;background:#09111e;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px}
+.breakdown{table-layout:fixed}
+.breakdown th,.breakdown td{overflow-wrap:anywhere}
+@media(max-width:800px){
+ .hero>div{min-width:0}.hero h1{overflow-wrap:anywhere}.language{flex-shrink:0}
+ .card{padding:12px}.field input,.field select,.skill-toolbar input{font-size:16px;min-height:44px}
+ .filter{min-height:40px}.button:not(.tiny){min-height:44px}
+ .skill-level{flex-wrap:wrap}.skill-level input{width:100%;max-width:58px;min-height:40px;font-size:16px;text-align:center}
+ .skill-name{font-size:.68rem;overflow-wrap:anywhere}.skill-meta{font-size:.59rem;overflow-wrap:anywhere}
+ .selected-list .skill-icon{width:min(100%,38px);height:auto;aspect-ratio:1}
+ .selected-list .slot-actions .button{min-height:32px;min-width:0;flex:1}
+ .result .value{font-size:1rem;overflow-wrap:anywhere}
+ .breakdown{font-size:.67rem}.breakdown th,.breakdown td{padding:6px 2px}.breakdown img{display:none}
+ .breakdown th:first-child{width:24%}.breakdown th:nth-child(2){width:10%}.breakdown th:nth-child(3){width:48%}
+}
+
+/* Wider ATK entry and a short reminder alongside it. */
+.profile-grid .attack-row{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;align-items:end}.attack-note{color:var(--muted);font-size:.72rem;line-height:1.35;margin:0}.attack-row .field input{width:100%}@media(max-width:370px){.profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.recommendation-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px}.recommendation-controls label{font-size:.78rem;color:var(--muted)}.recommendation-controls select{min-height:42px;background:#09111e;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px}.recommendation-controls .button{min-height:42px}
+
+/* One title, with the main name and its description styled on two lines. */
+.hero .hero-title{display:flex;flex-direction:column;gap:6px;line-height:1.18;letter-spacing:.02em;font-weight:650}.hero-title-main{font-size:clamp(1.2rem,4.8vw,2.05rem);color:var(--text)}.hero-title-detail{font-size:clamp(.86rem,3.4vw,1.12rem);font-weight:500;letter-spacing:.04em;color:var(--muted)}.hero .language{align-self:flex-start}
+
+.hero .hero-title-main{font-weight:700;letter-spacing:.025em}.hero .hero-title-detail{padding-left:3px;font-weight:550;letter-spacing:.035em}
+
+.hero .hero-title-main{font-size:clamp(1.32rem,5.2vw,2.2rem)}.hero .hero-title-detail{font-size:clamp(.96rem,3.7vw,1.22rem)}.notice{white-space:pre-line}
+
+/* Pixel-style wordmark; keep the subtitle in the regular interface font. */
+.hero .hero-title-main{font-family:'Press Start 2P',ui-monospace,monospace;font-size:clamp(.76rem,3.8vw,1.45rem);font-weight:400;letter-spacing:0;line-height:1.45;text-shadow:2px 2px 0 #314e74}
+
+/* Align all skill cards across the four independent element columns. */
+.skill-grid .skill{height:235px;min-width:0}
+.skill-grid .skill-pick{display:flex;flex-direction:column;align-items:center;min-width:0}
+.skill-grid .skill-name{display:flex!important;align-items:center;justify-content:center;height:3.6em;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
+.skill-grid .skill-meta{height:4.5em;line-height:1.25;overflow-wrap:anywhere}
+.skill-grid .skill-level{margin-top:auto;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.skill-grid .level-label{grid-column:1/-1;text-align:center;line-height:1}
+.skill-grid .skill-level input{grid-column:2;grid-row:2;width:100%;height:36px;min-height:0;padding:2px;font-size:.8rem}
+.skill-grid .level-step{grid-row:2;min-width:0;min-height:36px;padding:0}
+.skill-grid .skill{height:200px}
+.skill-grid .skill-meta{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;height:4.4em;margin-top:0;line-height:1.2}
+.skill-grid .skill-meta .badge{display:inline-block;line-height:1.25}
+.skill-grid .skill-detail{display:block;max-width:100%;line-height:1.25;overflow-wrap:anywhere}
+.skill-grid .skill-level{margin-top:0}
+
+/* Compact selection cards; rarity glow belongs to the icon, not the card. */
+.skill-grid .skill-name{height:3em}
+.skill-grid .skill-meta{height:4.1em;gap:2px}
+@media(max-width:800px){.skill-grid .skill{height:184px}}
+.skill-grid .skill-rarity-icon{border:1px solid var(--rarity-color,transparent);box-shadow:0 0 7px 2px var(--rarity-glow,transparent)}
+.skill-grid .rarity-common{--rarity-color:#eff4ff;--rarity-glow:rgba(235,242,255,.48)}
+.skill-grid .rarity-great{--rarity-color:#62e597;--rarity-glow:rgba(58,229,136,.52)}
+.skill-grid .rarity-rare{--rarity-color:#ffd65a;--rarity-glow:rgba(255,198,47,.52)}
+.skill-grid .rarity-epic{--rarity-color:#e886ff;--rarity-glow:rgba(206,83,255,.55)}
+.skill-grid .rarity-legendary{--rarity-color:#ff6970;--rarity-glow:rgba(255,62,70,.57)}
+.skill-grid .rarity-mythic{--rarity-color:#75edff;--rarity-glow:rgba(60,220,245,.58)}
+
+/* Clear touch feedback and a brief indication that new results are ready. */
+[data-action="simulate"]{transition:transform .12s ease,filter .12s ease;touch-action:manipulation}
+[data-action="simulate"]:active{transform:scale(.97);filter:brightness(1.2)}
+[data-action="simulate"][aria-busy="true"]{opacity:1;filter:brightness(1.15);cursor:wait}
+.simulation-status{color:var(--accent);font-size:.78rem;font-weight:700;margin:6px 0}
+.simulation-complete{animation:simulation-result-flash .8s ease-out}
+@keyframes simulation-result-flash{0%{box-shadow:0 0 0 3px rgba(109,224,189,.8)}100%{box-shadow:0 12px 25px rgba(0,0,0,.16)}}
+@media(prefers-reduced-motion:reduce){[data-action="simulate"]{transition:none}.simulation-complete{animation:none}}
