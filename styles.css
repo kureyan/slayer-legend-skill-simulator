@@ -86,6 +86,7 @@
 [data-action="simulate"]:active{transform:scale(.97);filter:brightness(1.2)}
 [data-action="simulate"][aria-busy="true"]{opacity:1;filter:brightness(1.15);cursor:wait}
 .simulation-status{color:var(--accent);font-size:.78rem;font-weight:700;margin:6px 0}
+.model-notes{margin-top:14px}
 .simulation-complete{animation:simulation-result-flash .8s ease-out}
 @keyframes simulation-result-flash{0%{box-shadow:0 0 0 3px rgba(109,224,189,.8)}100%{box-shadow:0 12px 25px rgba(0,0,0,.16)}}
 @media(prefers-reduced-motion:reduce){[data-action="simulate"]{transition:none}.simulation-complete{animation:none}}
