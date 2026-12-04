@@ -69,10 +69,22 @@
 .skill-grid .skill-detail{display:block;max-width:100%;line-height:1.25;overflow-wrap:anywhere}
 .skill-grid .skill-level{margin-top:0}
 
+/* Awakening selectors and bulk settings remain usable in the four-column phone layout. */
+.selection-header{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.bulk-controls{position:relative;flex:none}
+.bulk-controls summary{cursor:pointer;list-style:none;border:1px solid #3c5680;background:#202f4b;color:#e5edff;border-radius:9px;padding:10px 12px;font-weight:700;min-height:44px}
+.bulk-menu{position:absolute;right:0;top:calc(100% + 5px);width:min(300px,90vw);padding:12px;background:#111e34;border:1px solid #3c5680;border-radius:10px;box-shadow:0 8px 24px #0009;z-index:5;display:grid;gap:7px}
+.bulk-menu strong{font-size:.78rem}.bulk-menu small{color:var(--muted);font-size:.7rem}.bulk-row{display:flex;gap:5px}.bulk-row button{flex:1;border:1px solid #42657c;border-radius:6px;background:#173e4a;color:#e5fff8;min-height:38px;font-size:.72rem}
+.awakening-control{display:flex;width:100%;margin-top:3px;border:1px solid #31526a;border-radius:6px;overflow:hidden}
+.awakening-control button{flex:1;min-width:0;min-height:30px;border:0;border-right:1px solid #31526a;background:#101c30;color:#a8bad3;padding:2px 0;font-size:.65rem}
+.awakening-control button:last-child{border-right:0}.awakening-control button.active{background:#24645f;color:#e9fff8;font-weight:700}
+.awakening-placeholder{height:34px}.skill-grid .skill{height:220px}.awakening-notice{margin:0 0 8px}
+@media(max-width:800px){.skill-grid .skill{height:220px}}
+
 /* Compact selection cards; rarity glow belongs to the icon, not the card. */
 .skill-grid .skill-name{height:3em}
 .skill-grid .skill-meta{height:4.1em;gap:2px}
-@media(max-width:800px){.skill-grid .skill{height:184px}}
+@media(max-width:800px){.skill-grid .skill{height:220px}}
 .skill-grid .skill-rarity-icon{border:1px solid var(--rarity-color,transparent);box-shadow:0 0 7px 2px var(--rarity-glow,transparent)}
 .skill-grid .rarity-common{--rarity-color:#eff4ff;--rarity-glow:rgba(235,242,255,.48)}
 .skill-grid .rarity-great{--rarity-color:#62e597;--rarity-glow:rgba(58,229,136,.52)}
@@ -90,3 +102,16 @@
 .simulation-complete{animation:simulation-result-flash .8s ease-out}
 @keyframes simulation-result-flash{0%{box-shadow:0 0 0 3px rgba(109,224,189,.8)}100%{box-shadow:0 12px 25px rgba(0,0,0,.16)}}
 @media(prefers-reduced-motion:reduce){[data-action="simulate"]{transition:none}.simulation-complete{animation:none}}
+
+/* Compact interpretation of the awakening mockup, using the game's existing icons. */
+.skill-grid .skill{height:260px;background:linear-gradient(160deg,#101e36,#0a1529);border-color:#345779;box-shadow:inset 0 0 0 1px rgba(99,154,202,.12)}
+.awakening-section{width:100%;min-width:0;margin-top:2px}
+.awakening-label{display:flex;align-items:center;gap:4px;color:#cfe5f8;font-size:.66rem;line-height:1.2;text-align:left}
+.awakening-label::before{content:'◆';color:#73e5cb;font-size:.58rem;text-shadow:0 0 6px #53dabb}
+.awakening-label::after{content:'';height:1px;flex:1;background:linear-gradient(90deg,#436f9a,transparent)}
+.awakening-control{margin-top:4px;border-color:#527da6;border-radius:7px;background:#09172c}
+.awakening-control button{min-height:32px;background:transparent;color:#d3dff0;border-right:0;font-size:clamp(.48rem,1vw,.68rem);white-space:nowrap}
+.awakening-control button.active{color:#f1fffc;background:linear-gradient(145deg,#176d68,#217e75);box-shadow:inset 0 0 0 1px #76e9d0,0 0 9px rgba(87,222,190,.45);border-radius:5px}
+.awakening-effect{height:18px;margin-top:3px;text-align:center;color:#a8c1d8;font-size:.63rem}
+.awakening-placeholder{height:69px}
+@media(max-width:800px){.skill-grid .skill{height:260px}.awakening-control button{font-size:clamp(.45rem,2.1vw,.65rem)}}
